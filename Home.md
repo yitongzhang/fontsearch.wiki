@@ -1,15 +1,18 @@
 # Project management
 
 ##To do
-
+- Try to tag 10 test fonts (Charlie)
+- Test UI with users (Yitong)
+- Figure out a good front end framework (Yitong)
 ##Doing 
 
 ##Done
 
-# Library
-http://opentype.js.org/glyph-inspector.html<br>
-Blue dots are points on a path<br>
-Red dots are handles on bezier curve<br>
+# Resources
+- Library that converts font files to vectors: http://opentype.js.org/glyph-inspector.html
+- Glossary of typography terms: http://www.typographydeconstructed.com/category/type-glossary/
+- All google fonts: https://github.com/google/fonts/
+- 10 test fonts: https://www.dropbox.com/sh/mxp5407sifmvn5h/AAC3Hz7TjcB2R17xPQYurcpNa?dl=0
 
 # Font features to analyze
 ## x-height
