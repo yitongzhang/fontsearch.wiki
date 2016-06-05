@@ -1,9 +1,17 @@
+# Project management
+
+##To do
+
+##Doing 
+
+##Done
+
 # Library
 http://opentype.js.org/glyph-inspector.html
 Blue dots are points on a path
 Red dots are handles on bezier curve
 
-# global
+# Font features to analyze
 ## x-height
 = highest point of x / highest point of A
 ## stroke thickness
