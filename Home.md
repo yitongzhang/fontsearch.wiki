@@ -7,7 +7,7 @@
 ##Done
 
 # Library
-http://opentype.js.org/glyph-inspector.html
+http://opentype.js.org/glyph-inspector.html<b>
 Blue dots are points on a path
 Red dots are handles on bezier curve
 
