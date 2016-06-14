@@ -2,12 +2,16 @@
 
 ##To do
 - Try to tag 10 test fonts (Charlie)
-- Test UI with users (Yitong)
-- Figure out a good front end framework (Yitong)
+- Redesign and implemenet compare UI
+- Make Compare fonts template
+- Range filter -> double handle
+- Colour in selected section of range track 
+- Add dots on track for fonts being compared
+- Unshit the look of checkbox on range input 
+- Add font filtered pie chart
+
 
 ##Doing 
-
-##Done
 
 # Resources
 - Library that converts font files to vectors: http://opentype.js.org/glyph-inspector.html
