@@ -10,9 +10,6 @@
 - Unshit the look of checkbox on range input 
 - Add font filtered pie chart
 
-
-##Doing 
-
 # Resources
 - Library that converts font files to vectors: http://opentype.js.org/glyph-inspector.html
 - Glossary of typography terms: http://www.typographydeconstructed.com/category/type-glossary/
